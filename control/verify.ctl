@@ -1,4 +1,3 @@
-enabled: 1
-whitelist: 1832386840
+enabled: 0
 groups: 938178969,526866966,1038658584
-sig: e30d3b4410fa148ca0e2a069aa586793
+sig: 34db6eec576b784c94d2a90cbfe8fb7e
